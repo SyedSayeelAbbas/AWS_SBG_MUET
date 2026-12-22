@@ -11,7 +11,7 @@ import {
   X,
 } from "lucide-react";
 
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, type BezierDefinition } from "framer-motion";
 import { Link } from "react-router-dom";
 
 import Container from "../../components/layout/Container";
@@ -27,7 +27,7 @@ import {
 } from "../../constants/gallery";
 
 // Shared easing curve — matches AboutPage.jsx / EventsPage.jsx
-const EASE = [0.22, 1, 0.36, 1];
+const EASE: BezierDefinition = [0.22, 1, 0.36, 1];
 
 
 export default function GalleryPage() {

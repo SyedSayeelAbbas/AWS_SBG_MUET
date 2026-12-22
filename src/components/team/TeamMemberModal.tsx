@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, type Variants } from "framer-motion";
 import {
   X,
   Sparkles,
@@ -31,7 +31,7 @@ const contentContainer = {
   },
 };
 
-const contentItem = {
+const contentItem: Variants = {
   hidden: {
     opacity: 0,
     y: 16,

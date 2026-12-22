@@ -35,11 +35,10 @@ export default function FeaturedEvents() {
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
 
-          {featuredEvents.map((event, index) => (
+          {featuredEvents.map((event) => (
 
             <EventCard
               key={event.id}
-              index={index}
               {...event}
             />
 

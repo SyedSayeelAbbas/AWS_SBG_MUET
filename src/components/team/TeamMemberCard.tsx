@@ -12,7 +12,7 @@ interface Props {
 export default function TeamMemberCard({ member, onOpenDetails }: Props) {
   const [isHovered, setIsHovered] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
-  const { name, role, image, tagline, bio, period, stats, isHead } = member;
+  const { name, role, image, period, stats, isHead } = member;
 
   const mouseX = useMotionValue(0.5);
   const mouseY = useMotionValue(0.5);
