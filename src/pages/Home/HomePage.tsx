@@ -14,7 +14,7 @@ export default function HomePage() {
       <HeroSection />
       <CommunityStats />
       <AboutPreview />
-      <FeaturedEvents />
+      {/* <FeaturedEvents /> */}
       <GalleryPreview />
       <TeamPreview />
       <Testimonials />

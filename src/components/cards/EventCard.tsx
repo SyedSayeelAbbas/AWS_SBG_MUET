@@ -20,7 +20,7 @@ interface EventCardProps {
   status: "Upcoming" | "Completed" | "Live";
 }
 
-const FALLBACK_COVER = "https://picsum.photos/seed/event-fallback/1000/700";
+const FALLBACK_COVER = "https://picsum.photconst";
 const FALLBACK_LIGHTBOX = "https://picsum.photos/seed/event-fallback/1200/800";
 
 export default function EventCard({
