@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { Users2, Layers, Sparkle, ArrowDown } from "lucide-react";
 
 import Container from "../layout/Container";
@@ -24,7 +24,7 @@ const headlineContainer = {
   },
 };
 
-const headlineWord = {
+const headlineWord: Variants = {
   hidden: {
     opacity: 0,
     y: 24,

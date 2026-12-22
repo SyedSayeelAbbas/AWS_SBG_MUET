@@ -1,6 +1,6 @@
 import { useRef, type MouseEvent } from "react";
 import { motion, useMotionValue, useTransform } from "framer-motion";
-import { ArrowRight, Calendar, ShieldCheck, Quote } from "lucide-react";
+import { Calendar, ShieldCheck, Quote } from "lucide-react";
 import { FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa";
 
 import type { TeamMember } from "../../types/team";
@@ -29,7 +29,7 @@ export default function TeamCaptainCard({ member, onOpenDetails }: Props) {
   const mouseX = useMotionValue(0.5);
   const mouseY = useMotionValue(0.5);
 
-  const spotlightBackground = useTransform(
+  const spotlightBackground = useTransform<number, string>(
     [mouseX, mouseY],
     ([x, y]) =>
       `radial-gradient(480px circle at ${x * 100}% ${y * 100}%, rgba(167,139,250,0.16), transparent 70%)`

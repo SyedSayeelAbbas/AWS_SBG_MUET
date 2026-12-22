@@ -1,5 +1,5 @@
 import { ArrowRight, Sparkles } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, type BezierDefinition } from "framer-motion";
 import { Link } from "react-router-dom";
 
 import Container from "../../components/layout/Container";
@@ -8,7 +8,7 @@ import EventsHero from "../../components/sections/EventsHero";
 import EventsGrid from "../../components/sections/EGrid";
 
 // Shared easing curve — matches AboutPage.jsx exactly
-const EASE = [0.22, 1, 0.36, 1];
+const EASE: BezierDefinition = [0.22, 1, 0.36, 1];
 
 const trustItems = [
   "35+ events hosted",
